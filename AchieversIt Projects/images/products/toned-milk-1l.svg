@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Toned milk, 1 litre carton">
+  <defs>
+    <radialGradient id="bg2" cx="50%" cy="40%" r="75%">
+      <stop offset="0%" stop-color="hsl(200, 50%, 96%)"/>
+      <stop offset="100%" stop-color="hsl(205, 45%, 88%)"/>
+    </radialGradient>
+    <linearGradient id="carton" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#eef4f8"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg2)"/>
+  <!-- milk carton -->
+  <g transform="translate(200,215)">
+    <path d="M-70 -110 L70 -110 L70 110 L-70 110 Z" fill="url(#carton)" stroke="hsl(205,30%,72%)" stroke-width="3"/>
+    <path d="M-70 -110 L0 -150 L70 -110 Z" fill="url(#carton)" stroke="hsl(205,30%,72%)" stroke-width="3"/>
+    <rect x="-70" y="-46" width="140" height="90" fill="hsl(152,68%,42%)"/>
+    <text x="0" y="-8" font-family="Manrope, Arial, sans-serif" font-size="26" font-weight="800" fill="#fff" text-anchor="middle">AEGON</text>
+    <text x="0" y="22" font-family="Manrope, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff" text-anchor="middle" opacity="0.95">Toned Milk</text>
+    <text x="0" y="42" font-family="Manrope, Arial, sans-serif" font-size="13" font-weight="600" fill="#fff" text-anchor="middle" opacity="0.85">1 Litre</text>
+  </g>
+</svg>
